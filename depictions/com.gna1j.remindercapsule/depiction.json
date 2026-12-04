@@ -53,6 +53,18 @@
       "views": [
         {
           "class": "DepictionHeaderView",
+          "title": "1.1"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 新增原生编辑菜单可快速添加待办事项按钮\n- 新增长按胶囊读取剪贴板快速添加待办\n- 修复网速显示问题和拖动位置限制问题\n- 优化部分功能",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
           "title": "1.0-66"
         },
         {

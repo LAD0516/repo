@@ -76,14 +76,14 @@ Replaces: com.mlgm.pulloverx, com.dao.pulloverx, com.mlgm.pulloverx.preferences,
 Author: mlgm
 Maintainer: GnA1J
 Architecture: iphoneos-arm64
-Version: 1.5.20
-Installed-Size: 1704
+Version: 1.5.22
+Installed-Size: 1720
 SileoDepiction: https://LAD0516.github.io/repo/depictions/com.gna1j.pulloverx/depiction.json
-Filename: debs/com.gna1j.pulloverx_1.5.20_iphoneos-arm64.deb
-Size: 567998
-MD5sum: 7bb4168d6ecdba5895370e968d42c5fa
-SHA1: b6473a1c4312b6da4f94b6d7ade25e370eac9790
-SHA256: e03346dbef5652032d3f6eddac9046fad041abf0189c72eb8856f8cee26ad1b5
+Filename: debs/com.gna1j.pulloverx_1.5.22_iphoneos-arm64.deb
+Size: 571024
+MD5sum: ecece58abeb7ef8067b8029691a5cb5b
+SHA1: 95243d38145319f3b40ffe442ed3d9d552d29acc
+SHA256: 186254ac8109d422074e69f0cec5919a740ebc09fbeaadd86a2ded3eac81dc4e
 
 Package: com.gna1j.pulloverx
 Name: PullOverX
@@ -95,14 +95,14 @@ Replaces: com.mlgm.pulloverx, com.dao.pulloverx, com.mlgm.pulloverx.preferences,
 Author: mlgm
 Maintainer: GnA1J
 Architecture: iphoneos-arm64e
-Version: 1.5.20
-Installed-Size: 1704
+Version: 1.5.22
+Installed-Size: 1720
 SileoDepiction: https://LAD0516.github.io/repo/depictions/com.gna1j.pulloverx/depiction.json
-Filename: debs/com.gna1j.pulloverx_1.5.20_iphoneos-arm64e.deb
-Size: 567930
-MD5sum: 487f389904ee82df8d30828a8fca1010
-SHA1: 8cfac4696d5f8c57baa47a7212ad98f3b9a9069e
-SHA256: 5e876251671b1af9dd0d6590d23f735a94ec165babc6272a2693094db93dbdb7
+Filename: debs/com.gna1j.pulloverx_1.5.22_iphoneos-arm64e.deb
+Size: 571024
+MD5sum: d9736efb24ae82e9154561d8650a1158
+SHA1: b23a4ba5e45d81a4f46376a50df9b3167b8c5621
+SHA256: a12ce66979cc586dbe74d140077000eebbc0def6b12d9f9a71cea5b3a143e465
 
 Package: com.gna1j.qxplus
 Name: QX Plus
@@ -144,14 +144,14 @@ Author: GnA1J
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
-Version: 1.0-68
-Installed-Size: 1452
+Version: 1.1
+Installed-Size: 936
 SileoDepiction: https://LAD0516.github.io/repo/depictions/com.gna1j.remindercapsule/depiction.json
-Filename: debs/com.gna1j.remindercapsule_1.0-68_iphoneos-arm64.deb
-Size: 495352
-MD5sum: 141efe4cc9172e8f8ac20301b372c737
-SHA1: 24b7bb9ceecc15518e68ac56e48a8ff1d03b8109
-SHA256: 1e33ce3c6b911af8486a2a3e6fdfcabb693367a16ad55950751fb09c0d827088
+Filename: debs/com.gna1j.remindercapsule_1.1_iphoneos-arm64.deb
+Size: 285618
+MD5sum: 8a2966e7342060e4d9163fec614e8d99
+SHA1: 3f92dda68aaa7d0efe01de9f2ba04440a8d6832b
+SHA256: 4c2c37648a1551a08d92762e2bf3be474afa62708d18e5f84dfbced62f83d16d
 
 Package: com.gna1j.remindercapsule
 Name: ReminderCapsule 待办胶囊
@@ -161,14 +161,14 @@ Author: GnA1J
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64e
-Version: 1.0-68
-Installed-Size: 1452
+Version: 1.1
+Installed-Size: 936
 SileoDepiction: https://LAD0516.github.io/repo/depictions/com.gna1j.remindercapsule/depiction.json
-Filename: debs/com.gna1j.remindercapsule_1.0-68_iphoneos-arm64e.deb
-Size: 495234
-MD5sum: 22518d8db56cd9b5a706c6cfc555c128
-SHA1: 7a4b4f726bdbbb81b588f4912286c5b7ac04206a
-SHA256: c30692221ca19e75a6b216e5443bec96aa43570a4e02473986da1979d053db73
+Filename: debs/com.gna1j.remindercapsule_1.1_iphoneos-arm64e.deb
+Size: 285562
+MD5sum: 9f467619b16e5cba72844a8365ca104f
+SHA1: c9603f02ed02d05e8ae163ae089bc16fc0fa6535
+SHA256: 1b3b81ac936c28b1d8fb8d15087addeac66b8bb22c73b1140b87b17d9403d138
 
 Package: com.gna1j.stepup
 Name: StepUp
