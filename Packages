@@ -1,3 +1,39 @@
+Package: com.brend0n.accdemo
+Name: AccDemo
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Description: Control the speed of your game
+Maintainer: Brend0n <brendonjkding@126.com>
+Author: Brend0n <brendonjkding@126.com>
+Section: Tweaks
+Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.accdemo
+SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.accdemo/depiction.json
+Architecture: iphoneos-arm64
+Version: 0.2.5
+Installed-Size: 760
+Filename: debs/com.brend0n.accdemo_0.2.5_iphoneos-arm64.deb
+Size: 125302
+MD5sum: cddd43359334133c0e8488605ff6904c
+SHA1: 833c70f96efaed5ff4663c400ab5df31bde40f33
+SHA256: 82be97f3975beb42aa309790bb0d01af717a3b995556d396d1ea73b99c0a1a81
+
+Package: com.brend0n.accdemo
+Name: AccDemo
+Depends: mobilesubstrate, preferenceloader, com.opa334.altlist
+Description: Control the speed of your game
+Maintainer: Brend0n <brendonjkding@126.com>
+Author: Brend0n <brendonjkding@126.com>
+Section: Tweaks
+Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.accdemo
+SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.accdemo/depiction.json
+Architecture: iphoneos-arm64e
+Version: 0.2.5
+Installed-Size: 760
+Filename: debs/com.brend0n.accdemo_0.2.5_iphoneos-arm64e.deb
+Size: 125850
+MD5sum: d7ccab33316595c963d24200442d3dbb
+SHA1: 45942d21da0c0299690996e8017c9fb3b6856bf0
+SHA256: 5216212b03a28a14fcac9b5ffa527d97576e1d942802f34684f696bb2fdf57d9
+
 Package: com.gan1j.kspurify
 Name: KS Purify
 Description: 快手/快手极速版净化增强插件
