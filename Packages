@@ -5,8 +5,6 @@ Description: Control the speed of your game
 Maintainer: Brend0n <brendonjkding@126.com>
 Author: Brend0n <brendonjkding@126.com>
 Section: Tweaks
-Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.accdemo
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.accdemo/depiction.json
 Architecture: iphoneos-arm64
 Version: 0.2.5
 Installed-Size: 760
@@ -23,8 +21,6 @@ Description: Control the speed of your game
 Maintainer: Brend0n <brendonjkding@126.com>
 Author: Brend0n <brendonjkding@126.com>
 Section: Tweaks
-Depiction: http://brendonjkding.github.io/depictions/web/?p=com.brend0n.accdemo
-SileoDepiction: http://brendonjkding.github.io/depictions/web/com.brend0n.accdemo/depiction.json
 Architecture: iphoneos-arm64e
 Version: 0.2.5
 Installed-Size: 760
