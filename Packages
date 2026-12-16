@@ -132,7 +132,7 @@ SHA256: 19ac29d818efafe67f8c3953282193dd67e5250dde98d6eb236e5edf0cc3d3d9
 
 Package: com.gna1j.pulloverx
 Name: PullOverX
-Description: PullOver X - 优化增强版，基于mlgm的PullOver X修改。修复冻结模式截图隐藏失效,增加支持「卡片大小」设置，增加支持显示收藏应用 + 最近应用，增加多种弧形展开方式，优化部分功能。
+Description: PullOver X - 优化增强版，基于mlgm的PullOver X修改。修复冻结模式截图隐藏失效,增加支持「卡片大小」设置，增加支持显示收藏应用 + 最近应用，增加多种弧形展开方式，增加「左手模式」设置（把手与卡片镜像到屏幕左侧），优化部分功能。
 Section: Tweaks
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Conflicts: com.mlgm.pulloverx, com.dao.pulloverx, com.c1d3r.pulloverpro, com.dao.pulloverpro
@@ -140,18 +140,18 @@ Replaces: com.mlgm.pulloverx, com.dao.pulloverx, com.mlgm.pulloverx.preferences,
 Author: mlgm
 Maintainer: GnA1J
 Architecture: iphoneos-arm64
-Version: 1.5.22
+Version: 1.6.0
 Installed-Size: 1720
 SileoDepiction: https://LAD0516.github.io/repo/depictions/com.gna1j.pulloverx/depiction.json
-Filename: debs/com.gna1j.pulloverx_1.5.22_iphoneos-arm64.deb
-Size: 571024
-MD5sum: ecece58abeb7ef8067b8029691a5cb5b
-SHA1: 95243d38145319f3b40ffe442ed3d9d552d29acc
-SHA256: 186254ac8109d422074e69f0cec5919a740ebc09fbeaadd86a2ded3eac81dc4e
+Filename: debs/com.gna1j.pulloverx_1.6.0_iphoneos-arm64.deb
+Size: 572246
+MD5sum: e06e115d061073dd93879b8acc177ea0
+SHA1: 38e54672a84bd3b90ee6884184146b0211d1e3bc
+SHA256: 899c31464184a64d07637b19abc8287b5cd0d77822e401073ea16be20341e451
 
 Package: com.gna1j.pulloverx
 Name: PullOverX
-Description: PullOver X - 优化增强版，基于mlgm的PullOver X修改。修复冻结模式截图隐藏失效,增加支持「卡片大小」设置，增加支持显示收藏应用 + 最近应用，增加多种弧形展开方式，优化部分功能。
+Description: PullOver X - 优化增强版，基于mlgm的PullOver X修改。修复冻结模式截图隐藏失效,增加支持「卡片大小」设置，增加支持显示收藏应用 + 最近应用，增加多种弧形展开方式，增加「左手模式」设置（把手与卡片镜像到屏幕左侧），优化部分功能。
 Section: Tweaks
 Depends: firmware (>= 14.0), mobilesubstrate, preferenceloader
 Conflicts: com.mlgm.pulloverx, com.dao.pulloverx, com.c1d3r.pulloverpro, com.dao.pulloverpro
@@ -159,14 +159,14 @@ Replaces: com.mlgm.pulloverx, com.dao.pulloverx, com.mlgm.pulloverx.preferences,
 Author: mlgm
 Maintainer: GnA1J
 Architecture: iphoneos-arm64e
-Version: 1.5.22
+Version: 1.6.0
 Installed-Size: 1720
 SileoDepiction: https://LAD0516.github.io/repo/depictions/com.gna1j.pulloverx/depiction.json
-Filename: debs/com.gna1j.pulloverx_1.5.22_iphoneos-arm64e.deb
-Size: 571024
-MD5sum: d9736efb24ae82e9154561d8650a1158
-SHA1: b23a4ba5e45d81a4f46376a50df9b3167b8c5621
-SHA256: a12ce66979cc586dbe74d140077000eebbc0def6b12d9f9a71cea5b3a143e465
+Filename: debs/com.gna1j.pulloverx_1.6.0_iphoneos-arm64e.deb
+Size: 572334
+MD5sum: 0314ed9b3d9083dd65cd6f4a5a75856b
+SHA1: ca15085a60b2714274038f440ee86b59aae47c3e
+SHA256: 9437d7ba419e959f02dde304a7e6a68ac408a5748d38fedbc11a86934bf4f791
 
 Package: com.gna1j.qxplus
 Name: QX Plus
@@ -199,6 +199,38 @@ Size: 208994
 MD5sum: 7561d1ef088a70ce24d8006185efa842
 SHA1: 34f224fdeb55d012de6edd29a5746d05ccbdad85
 SHA256: 16cc9ffb4d01b1e6178776f38200c0b036cac2a335b412f58bf0a7de26e3b24e
+
+Package: com.gna1j.reloclocrefresh
+Name: RelocLocRefresh
+Description: 适用于：Reloc/iReloc ，防止远距离回弹。长按底部标签栏呼出设置，巨魔注入无效。
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Maintainer: GnA1J
+Author: GnA1J
+Architecture: iphoneos-arm64
+Version: 1.0
+Installed-Size: 392
+Filename: debs/com.gna1j.reloclocrefresh_1.0_iphoneos-arm64.deb
+Size: 56852
+MD5sum: f4d13d9a11d488d874c6393c3e136904
+SHA1: 2a055e81ea33f57c9f74ecb6a46dc5b45e91f896
+SHA256: 39bcb978a5a1e1c03678cb8339c634241e97bf38f5130cd6175962c6301063e5
+
+Package: com.gna1j.reloclocrefresh
+Name: RelocLocRefresh
+Description: 适用于：Reloc/iReloc ，防止远距离回弹。长按底部标签栏呼出设置，巨魔注入无效。
+Section: Tweaks
+Depends: firmware (>= 15.0)
+Maintainer: GnA1J
+Author: GnA1J
+Architecture: iphoneos-arm64e
+Version: 1.0
+Installed-Size: 392
+Filename: debs/com.gna1j.reloclocrefresh_1.0_iphoneos-arm64e.deb
+Size: 56792
+MD5sum: 4c4272d5e562ef2fff1d6ee13cf6c571
+SHA1: a9a1a31ef3df0daff656c990b28113452e17c97c
+SHA256: 6c811f14e3a3ec314f87b4fc5d072d2f3f1326d42de48d45e851371af41738aa
 
 Package: com.gna1j.remindercapsule
 Name: ReminderCapsule 待办胶囊

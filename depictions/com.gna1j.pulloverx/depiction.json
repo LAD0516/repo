@@ -13,7 +13,7 @@
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "PullOver X - 优化增强版，基于 mlgm 的 PullOver X 修改。修复冻结模式截图/录屏隐藏失效，增加「卡片大小」设置，增加显示收藏应用 + 最近应用，增加多种弧形展开方式，优化部分功能。",
+          "markdown": "PullOver X - 优化增强版，基于 mlgm 的 PullOver X 修改。修复冻结模式截图/录屏隐藏失效，增加「卡片大小」设置，增加显示收藏应用 + 最近应用，增加多种弧形展开方式，增加「左手模式」设置（把手与卡片镜像到屏幕左侧），优化部分功能。",
           "useSpacing": true
         },
         {
@@ -44,6 +44,21 @@
               "fullSizeURL": "https://LAD0516.github.io/repo/depictions/com.gna1j.pulloverx/screenshots/pulloverx-3.jpg"
             }
           ]
+        }
+      ]
+    },
+    {
+      "class": "DepictionStackView",
+      "tabname": "更新日志",
+      "views": [
+        {
+          "class": "DepictionHeaderView",
+          "title": "1.6.0"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 增加左手模式\n- 修复已知 bug",
+          "useSpacing": true
         }
       ]
     }
