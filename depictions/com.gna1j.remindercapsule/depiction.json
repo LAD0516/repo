@@ -53,11 +53,23 @@
       "views": [
         {
           "class": "DepictionHeaderView",
+          "title": "1.2"
+        },
+        {
+          "class": "DepictionMarkdownView",
+          "markdown": "- 增加胶囊显示黑名单 / 白名单功能\n- 增加防误触功能\n- 增加液态玻璃胶囊背景\n- 解决已知问题",
+          "useSpacing": true
+        },
+        {
+          "class": "DepictionSeparatorView"
+        },
+        {
+          "class": "DepictionHeaderView",
           "title": "1.1"
         },
         {
           "class": "DepictionMarkdownView",
-          "markdown": "- 新增原生编辑菜单可快速添加待办事项按钮\n- 新增长按胶囊读取剪贴板快速添加待办\n- 修复网速显示问题和拖动位置限制问题\n- 优化部分功能",
+          "markdown": "- 增加原生编辑菜单可快速添加待办事项按钮功能\n- 增加长按胶囊读取剪贴板快速添加待办功能\n- 修复网速显示问题和拖动位置限制问题\n- 优化部分功能",
           "useSpacing": true
         },
         {

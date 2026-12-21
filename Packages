@@ -240,14 +240,14 @@ Author: GnA1J
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64
-Version: 1.1
-Installed-Size: 936
+Version: 1.2
+Installed-Size: 968
 SileoDepiction: https://LAD0516.github.io/repo/depictions/com.gna1j.remindercapsule/depiction.json
-Filename: debs/com.gna1j.remindercapsule_1.1_iphoneos-arm64.deb
-Size: 285618
-MD5sum: 8a2966e7342060e4d9163fec614e8d99
-SHA1: 3f92dda68aaa7d0efe01de9f2ba04440a8d6832b
-SHA256: 4c2c37648a1551a08d92762e2bf3be474afa62708d18e5f84dfbced62f83d16d
+Filename: debs/com.gna1j.remindercapsule_1.2_iphoneos-arm64.deb
+Size: 304778
+MD5sum: 3aeae59d590dd86c1435fe212b1f46a4
+SHA1: 7c0aa51dd50ebb7b9b0e4ca5025a7c1e91f609ed
+SHA256: c8297716ca18495dce2b9cc89ccbde40624567b4598dc488aa3fc224309c2de2
 
 Package: com.gna1j.remindercapsule
 Name: ReminderCapsule 待办胶囊
@@ -257,14 +257,14 @@ Author: GnA1J
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
 Architecture: iphoneos-arm64e
-Version: 1.1
-Installed-Size: 936
+Version: 1.2
+Installed-Size: 968
 SileoDepiction: https://LAD0516.github.io/repo/depictions/com.gna1j.remindercapsule/depiction.json
-Filename: debs/com.gna1j.remindercapsule_1.1_iphoneos-arm64e.deb
-Size: 285562
-MD5sum: 9f467619b16e5cba72844a8365ca104f
-SHA1: c9603f02ed02d05e8ae163ae089bc16fc0fa6535
-SHA256: 1b3b81ac936c28b1d8fb8d15087addeac66b8bb22c73b1140b87b17d9403d138
+Filename: debs/com.gna1j.remindercapsule_1.2_iphoneos-arm64e.deb
+Size: 304702
+MD5sum: d8d0e153c2d214986f3b419e75e731c1
+SHA1: e955bf20677e48ba9c8c20901eab7279a211d015
+SHA256: b897fd4c9026c8e0c8b65a3bbfd961163e2fa56e62eca45dea3c7cf934a3bd0b
 
 Package: com.gna1j.safaripasswordfix
 Name: SafariPasswordFix
