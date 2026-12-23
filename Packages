@@ -39,13 +39,13 @@ Author: GnA1J
 Section: Tweaks
 Depends: firmware (>= 15.0), ellekit
 Architecture: iphoneos-arm64
-Version: 0.4.0
-Installed-Size: 484
-Filename: debs/com.gan1j.kspurify_0.4.0_iphoneos-arm64.deb
-Size: 161326
-MD5sum: a105752d450eff28458d3577013e9c07
-SHA1: ae2d2a0b08036f33620e82fc67f91500e0d7e379
-SHA256: e8c250c9e43dcce55c0fec4ef107e92a92bb97adbecd59c322d30938b25a6ae5
+Version: 1.0
+Installed-Size: 532
+Filename: debs/com.gan1j.kspurify_1.0_iphoneos-arm64.deb
+Size: 185086
+MD5sum: a53f912d08f1ffed178e4cc590808fc5
+SHA1: 49e22091313c0473cf386d5741c42babc8b20178
+SHA256: 86b90d311a382b1d571a54c5d8bdba0e202f2d8426e284d80282e37a8cdaa685
 
 Package: com.gan1j.kspurify
 Name: KS Purify
@@ -56,13 +56,13 @@ Author: GnA1J
 Section: Tweaks
 Depends: firmware (>= 15.0), ellekit
 Architecture: iphoneos-arm64e
-Version: 0.4.0
-Installed-Size: 484
-Filename: debs/com.gan1j.kspurify_0.4.0_iphoneos-arm64e.deb
-Size: 161272
-MD5sum: 2a0753c0152428b6ebc59cd7b80df3d0
-SHA1: bbfcb3a6154e37c61559f439a2d71ee0f2643102
-SHA256: 43ed20c67ca5c7567f707abbea154b0113c606342d39bd0ac714aa13cbdca5fc
+Version: 1.0
+Installed-Size: 532
+Filename: debs/com.gan1j.kspurify_1.0_iphoneos-arm64e.deb
+Size: 185012
+MD5sum: 31ee294d8ef39f29ea6ba3c7e4d30e0f
+SHA1: 7989df16f978acba308a0906d62a445418176bc2
+SHA256: 57dd8d8aca2d90cb426ee80c0266839ff43b2c0ff79329c9313f0aef0573b42a
 
 Package: com.gna1j.appdataplus
 Name: AppData Extension
