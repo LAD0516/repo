@@ -268,7 +268,7 @@ SHA256: b897fd4c9026c8e0c8b65a3bbfd961163e2fa56e62eca45dea3c7cf934a3bd0b
 
 Package: com.gna1j.safaripasswordfix
 Name: SafariPasswordFix
-Description: 修复 iOS低系统Safari 注册/改密码页点击密码框导致的卡死问题。
+Description: 解决某些低系统的Safari浏览器在注册/ 改密码页面点击密码框后因为自动填充功能导致页面的卡死的问题。
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate
 Maintainer: GnA1J
@@ -277,14 +277,14 @@ Architecture: iphoneos-arm64
 Version: 1.0
 Installed-Size: 168
 Filename: debs/com.gna1j.safaripasswordfix_1.0_iphoneos-arm64.deb
-Size: 7288
-MD5sum: 3d525b8b48f1d16edabeaa7b143f1960
-SHA1: b2471455d036404e4f9dec48188d02b555975031
-SHA256: 18adc824548265d2863b83efe26a2dff1de9ceeba894fe52807e8556bf7c6ab2
+Size: 7354
+MD5sum: 2b7a1f0c0a6bf0f30f7d8dd5b063fa5f
+SHA1: 439fce661055b0c04286625e4d5fce42b1d0c763
+SHA256: 04c8c354df92ef308fbad8aab2ea1110c591ece7ba7c5afc088ba37b3d1ccced
 
 Package: com.gna1j.safaripasswordfix
 Name: SafariPasswordFix
-Description: 修复 iOS低系统Safari 注册/改密码页点击密码框导致的卡死问题。
+Description: 解决某些低系统的Safari浏览器在注册/ 改密码页面点击密码框后因为自动填充功能导致页面的卡死的问题。
 Section: Tweaks
 Depends: firmware (>= 15.0), mobilesubstrate
 Maintainer: GnA1J
@@ -293,10 +293,10 @@ Architecture: iphoneos-arm64e
 Version: 1.0
 Installed-Size: 168
 Filename: debs/com.gna1j.safaripasswordfix_1.0_iphoneos-arm64e.deb
-Size: 7226
-MD5sum: 0f568fb38d4aee42977ce022b2ec3279
-SHA1: e2a00e292d56cc7701d1de38a964e03602516733
-SHA256: 9a0657cbb8b0b033990fa9e65890038a2c4fbaf3ba5916cd5b0ea1dca5d62001
+Size: 7288
+MD5sum: 3f0e43eb179f7603a1ae8f76e17c242f
+SHA1: 11ed6fcc3f90be69283f60ac6742ca989ebef462
+SHA256: 6681c4d442edc45f913824e6fc32a58d7e34557f6b3fc0131ef2fe52bb61448b
 
 Package: com.gna1j.stepup
 Name: StepUp
