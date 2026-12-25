@@ -208,13 +208,13 @@ Depends: firmware (>= 15.0)
 Maintainer: GnA1J
 Author: GnA1J
 Architecture: iphoneos-arm64
-Version: 1.0
-Installed-Size: 392
-Filename: debs/com.gna1j.reloclocrefresh_1.0_iphoneos-arm64.deb
-Size: 56852
-MD5sum: f4d13d9a11d488d874c6393c3e136904
-SHA1: 2a055e81ea33f57c9f74ecb6a46dc5b45e91f896
-SHA256: 39bcb978a5a1e1c03678cb8339c634241e97bf38f5130cd6175962c6301063e5
+Version: 1.1
+Installed-Size: 468
+Filename: debs/com.gna1j.reloclocrefresh_1.1_iphoneos-arm64.deb
+Size: 86936
+MD5sum: 5544a7d743448f3b1c9d99769f9d0ca0
+SHA1: 75d9071744037dfd3a16f559e09f110d85789c30
+SHA256: 31a9bc86c63d1d37f6ea0c36a583a376b8eba2dfca71ca613c3ae920bbce4921
 
 Package: com.gna1j.reloclocrefresh
 Name: RelocLocRefresh
@@ -224,13 +224,13 @@ Depends: firmware (>= 15.0)
 Maintainer: GnA1J
 Author: GnA1J
 Architecture: iphoneos-arm64e
-Version: 1.0
-Installed-Size: 392
-Filename: debs/com.gna1j.reloclocrefresh_1.0_iphoneos-arm64e.deb
-Size: 56792
-MD5sum: 4c4272d5e562ef2fff1d6ee13cf6c571
-SHA1: a9a1a31ef3df0daff656c990b28113452e17c97c
-SHA256: 6c811f14e3a3ec314f87b4fc5d072d2f3f1326d42de48d45e851371af41738aa
+Version: 1.1
+Installed-Size: 468
+Filename: debs/com.gna1j.reloclocrefresh_1.1_iphoneos-arm64e.deb
+Size: 86884
+MD5sum: 9667dad65305b1e5d4e8c21d596ca312
+SHA1: c8af67d0f247a9bc4bb2c91b4b9d48b7cc5d1332
+SHA256: 727e28c0f845e526f9cc320f72bcff7705a8a73d18a4010a2bd19cd2ef87eb39
 
 Package: com.gna1j.remindercapsule
 Name: ReminderCapsule 待办胶囊
