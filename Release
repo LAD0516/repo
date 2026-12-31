@@ -7,16 +7,16 @@ Architectures: iphoneos-arm64 iphoneos-arm64e
 Components: main
 Description: 个人越狱插件源
 Icon: https://LAD0516.github.io/repo/avatar.png
-Date: Sun, 27 Dec 2026 06:01:38 UTC
+Date: Thu, 31 Dec 2026 13:59:36 UTC
 MD5Sum:
- b5c0bff1478fca061b45dcad57661a59            15219 Packages
- 68686b18b07d809a7aab1eaeb79fb759             4672 Packages.gz
- faed41abbb4d5daa8ffccbce1ca3419d             4776 Packages.bz2
+ 86fb21186b00f2e847621b0e28eb5709            16435 Packages
+ a05bf342131b8ed39f5d70ab9c4023b9             4967 Packages.gz
+ ac04e58947e1b88943967461ed047032             5028 Packages.bz2
 SHA1:
- 805c8f8e89748e435ef72b1fc4613d52137b40e1            15219 Packages
- 7dd36c596af08da5b30fbe03f1fe6b87f38f1a8e             4672 Packages.gz
- 9d44e228e5a9efbd92d6a4dc1b184e05042db6c3             4776 Packages.bz2
+ 5e78954b4cee1a7fe6d5119074366f00ceda3108            16435 Packages
+ 4f0a2cdce5ec0ef10efb3cbba00d4b5879c3e433             4967 Packages.gz
+ 2c551e39bbc0930e13267d931c4561091efb75ba             5028 Packages.bz2
 SHA256:
- c3629d3607db4520f2180f6632004d462b4a9ef82ddaddab1f0720daf8f9a7c4            15219 Packages
- 394258b1076c0e27949ab574fd2fd5fbdc2c2c77ed39489d413d7ecc3f6fce14             4672 Packages.gz
- 87eef088d6a41cf2233e3478d32396dbc719a6a1b9e52bc98cda41d1155abbf7             4776 Packages.bz2
+ b6548b4040849ca681d07b90c7492058f3b4e0289b6ad3be70e89bb27584f97b            16435 Packages
+ b297a0f484d183051a0bc05a99c6dd4bfb5a9288b115906f5c66bab0eae263d1             4967 Packages.gz
+ f4dc1541b7f005b991de91491a3d7147fdc8dc85ddb0c4ae22db1e4d59e19e2b             5028 Packages.bz2

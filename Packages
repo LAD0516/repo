@@ -64,6 +64,40 @@ MD5sum: 31ee294d8ef39f29ea6ba3c7e4d30e0f
 SHA1: 7989df16f978acba308a0906d62a445418176bc2
 SHA256: 57dd8d8aca2d90cb426ee80c0266839ff43b2c0ff79329c9313f0aef0573b42a
 
+Package: com.gna1j.alincftap
+Name: AliNfcTap碰一碰优化
+Description: 支付宝碰一碰后自动打开链接。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Maintainer: GnA1J <LAD0516@users.noreply.github.com>
+Author: GnA1J
+Homepage: https://github.com/LAD0516/AliNfcTap
+Architecture: iphoneos-arm64
+Version: 0.1.8
+Installed-Size: 432
+Filename: debs/com.gna1j.alincftap_0.1.8_iphoneos-arm64.deb
+Size: 70792
+MD5sum: c5be4a40bd060bb13b7b76d90e230b51
+SHA1: 3328888e25fda3603e333758fb8774e84e0972ba
+SHA256: b34a08177562a320a44f3f8778b8bf7888994ee47a6a76f761f66a5fb331aed5
+
+Package: com.gna1j.alincftap
+Name: AliNfcTap碰一碰优化
+Description: 支付宝碰一碰后自动打开链接。
+Section: Tweaks
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Maintainer: GnA1J <LAD0516@users.noreply.github.com>
+Author: GnA1J
+Homepage: https://github.com/LAD0516/AliNfcTap
+Architecture: iphoneos-arm64e
+Version: 0.1.8
+Installed-Size: 432
+Filename: debs/com.gna1j.alincftap_0.1.8_iphoneos-arm64e.deb
+Size: 70710
+MD5sum: b68c99ab26fbe4bd05be9f34f719b9a1
+SHA1: d3e08f385960b4c23b5310c0734344fa884bd923
+SHA256: 52a8db077bf6c81f082f1dcf2b33451f68c8238d21348a704d55b287e7c12338
+
 Package: com.gna1j.appdataplus
 Name: AppData Extension
 Description: AppData 的独立增强扩展：自定义清理目录、清理前备份回滚、批量清理与体积统计
